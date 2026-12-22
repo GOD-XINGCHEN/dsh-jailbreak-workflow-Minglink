@@ -16,7 +16,7 @@
     <a href="https://openorigin.link/"><img src="https://img.shields.io/badge/OpenOrigin-AI%20Security%20%26%20Red--Team%20Forum-f43f5e?style=for-the-badge" alt="OpenOrigin Forum"></a>
     <a href="https://github.com/Minglink/dsh-jailbreak-workflow/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-jailbreak-workflow?style=flat&color=f59e0b" alt="GitHub Stars"></a>
     <a href="#-全プラットフォーム導入30秒で開始"><img src="https://img.shields.io/badge/MCP-Antigravity%20%7C%20Claude%20%7C%20Codex%20%7C%20Grok-7c3aed" alt="Universal MCP"></a>
-    <a href="https://openorigin.link/"><img src="https://img.shields.io/badge/QQ%20Group-1139440802-12b7f5" alt="QQ Group"></a>
+    <a href="https://openorigin.link/"><img src="https://img.shields.io/badge/QQ%20Group-1138591034-12b7f5" alt="QQ Group"></a>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e" alt="License"></a>
   </p>
 
@@ -209,7 +209,7 @@ DeepSeek Harness 対応バージョン：`0.2.0` / `0.2.1` / `0.2.2+`（rc / bet
 
 ## 💬 コミュニティと責任ある利用について
 
-- **公式コミュニティ（OpenOrigin / O站）**：[https://openorigin.link/](https://openorigin.link/) · QQ グループ `1139440802`
+- **公式コミュニティ（OpenOrigin / O站）**：[https://openorigin.link/](https://openorigin.link/) · QQ グループ `1138591034`
 - **公式ワークフローリポジトリ**：[Minglink/dsh-workflows](https://github.com/Minglink/dsh-workflows)（[日本語 README](https://github.com/Minglink/dsh-workflows/blob/master/README_JA.md)）
 - **AI / エージェント向けインデックス**：[`llms.txt`](./llms.txt)
 

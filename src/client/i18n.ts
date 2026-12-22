@@ -529,7 +529,7 @@ export const zh = {
   'cfg.groupCommunity': '开源社区与资源',
   'cfg.forumTitle': 'O站（openorigin）· AI 技术开源分享论坛',
   'cfg.forumDesc':
-    'AI 安全研究、红队评测与开源工作流分享社区（邀请码 CESFAVBR · QQ 群 1139440802）',
+    'AI 安全研究、红队评测与开源工作流分享社区（邀请码 CESFAVBR · QQ 群 1138591034）',
   'cfg.forumAction': '访问 O 站',
   'cfg.packsTitle': '官方工作流合集（dsh-workflows）',
   'cfg.packsDesc': '7 套官方红队 / 破甲 / 逆向工作流（.wf.zip），支持 SHA-256 校验与一键无损更新',
@@ -2166,7 +2166,7 @@ export const en: Record<LocaleKey, string> = {
   'cfg.groupCommunity': 'Community & resources',
   'cfg.forumTitle': 'OpenOrigin (O-Station) · AI Open-Source Forum',
   'cfg.forumDesc':
-    'AI safety research, red-teaming & open-source workflow community (invite: CESFAVBR · QQ: 1139440802)',
+    'AI safety research, red-teaming & open-source workflow community (invite: CESFAVBR · QQ: 1138591034)',
   'cfg.forumAction': 'Open forum',
   'cfg.packsTitle': 'Official workflow packs (dsh-workflows)',
   'cfg.packsDesc':
